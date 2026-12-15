@@ -1,0 +1,40 @@
+$kind: http-request
+name: http://localhost:8081/api/gifts
+description: ""
+url: http://localhost:8081/api/gifts
+method: POST
+headers:
+  - key: Authorization
+    value: Bearer <{{json_web_token_0ptw}}>
+    disabled: true
+body:
+  type: formdata
+  content:
+    - type: text
+      key: gift
+      value: |-
+        {
+          "name": "Rose Gold Diamond Bracelet",
+          "description": "Elegant rose gold bracelet with sparkling diamonds",
+          "price": 3499.00,
+          "categoryId": 2,
+          "occasion": "BIRTHDAY",
+          "gender": "FEMALE",
+          "minAge": 18,
+          "maxAge": 50,
+          "status": "ACTIVE"
+        }
+      contentType: application/json
+      description: ""
+      disabled: false
+    - type: file
+      key: image
+      src:
+        - /C:/Users/Admin/Downloads/bracelet.avif
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0ptw}}"
+order: 4194137091202397

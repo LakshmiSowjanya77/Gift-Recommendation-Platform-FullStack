@@ -1,0 +1,9 @@
+$kind: http-request
+order: 2000
+method: GET
+url: 'http://localhost:8081/api/gifts'
+auth:
+  type: bearer
+  credentials:
+    - key: token
+      value: '{{authToken}}'
