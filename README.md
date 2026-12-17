@@ -241,5 +241,5 @@ Gift-Recommendation-Platform/
 - No API gateway or service discovery. Service URLs (`localhost` ports) are fixed in the Feign clients and in `frontend/src/api`.
 - No admin screen in the frontend yet. Gifts and categories are managed through the API.
 - The API for a user's order history exists, but there is no "My orders" page yet.
-- Uploaded images are stored on the local disk. For deployment they should move to cloud storage.
+- Uploaded images are stored on the local disk. 
 - The token is kept in `localStorage`.
